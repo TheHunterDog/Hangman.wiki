@@ -1,0 +1,1 @@
+- The person who is choosing a word may not help the other person.
